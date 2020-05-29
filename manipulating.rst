@@ -48,7 +48,7 @@ The :mod:`ast` module has a couple of functions for inspecting nodes:
 * :func:`ast.get_docstring` gets the docstring of a :class:`~ast.FunctionDef`,
   :class:`~ast.ClassDef` or :class:`~ast.Module` node.
 * :func:`ast.dump` returns a string showing the node and any children. See also
-  `the pretty printer <https://bitbucket.org/takluyver/greentreesnakes/src/default/astpp.py>`_
+  `the pretty printer <https://bitbucket.org/takluyver/greentreesnakes/src/master/astpp.py>`_
   used in this guide.
 
 Modifying the tree

@@ -91,7 +91,7 @@ Literals
 
 .. note::
    The pretty-printer used in these examples is available `in the source repository
-   <https://bitbucket.org/takluyver/greentreesnakes/src/default/astpp.py>`_ for
+   <https://bitbucket.org/takluyver/greentreesnakes/src/master/astpp.py>`_ for
    Green Tree Snakes.
 
 .. class:: Bytes(s)

@@ -2,7 +2,7 @@ Examples of working with ASTs
 =============================
 
 Working versions of these examples are in the `examples directory of the source
-repository <https://bitbucket.org/takluyver/greentreesnakes/src/default/examples>`_.
+repository <https://bitbucket.org/takluyver/greentreesnakes/src/master/examples>`_.
 
 Wrapping integers
 -----------------
@@ -29,7 +29,7 @@ to wrap the integer literals ``1`` and ``3`` in a class::
     # The tree is now equivalent to Integer(1)/Integer(3)
     # We would also need to define the Integer class and its __truediv__ method.
 
-See `wrap_integers.py <https://bitbucket.org/takluyver/greentreesnakes/src/default/examples/wrap_integers.py>`_
+See `wrap_integers.py <https://bitbucket.org/takluyver/greentreesnakes/src/master/examples/wrap_integers.py>`_
 for a working demonstration.
 
 Simple test framework
@@ -79,7 +79,7 @@ assertions into similar function calls.
             # Remember to return the original node if we don't want to change it.
             return node
 
-See `test_framework/run.py <https://bitbucket.org/takluyver/greentreesnakes/src/default/examples/test_framework/run.py>`_
+See `test_framework/run.py <https://bitbucket.org/takluyver/greentreesnakes/src/master/examples/test_framework/run.py>`_
 for a working demonstration of both parts.
 
 Real projects
