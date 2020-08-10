@@ -219,6 +219,25 @@ Expressions
         Expr(value=UnaryOp(op=USub(), operand=Name(id='a', ctx=Load()))),
       ])
 
+.. class:: NamedExpr(target, value)
+
+    .. versionadded:: 3.8
+
+    Used to bind an expression to a name using the walrus operator ``:=``. ``target``
+    holds a ``:class:`Name`` which is the name the expression is bound to. Note that
+    the ``ctx`` of the ``:class:`Name`` should be set to :class:`Store`. ``value`` is
+    any node valid as the ``value`` of :class:`Expr`.
+
+::
+
+    >>> parseprint("b = (a := 1)")
+    Module(body=[
+        Assign(targets=[
+            Name(id='b', ctx=Store()),
+        ], value=NamedExpr(target=Name(id='a', ctx=Store()), value=Constant(value=1, kind=None)), type_comment=None),
+    ], type_ignores=[])
+
+
 .. class:: UnaryOp(op, operand)
 
    A unary operation. ``op`` is the operator, and ``operand`` any expression
