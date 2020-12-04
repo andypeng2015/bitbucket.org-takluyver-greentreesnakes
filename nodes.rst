@@ -509,7 +509,7 @@ Statements
    >>> parseprint("a = 1 # type: int", type_comments=True)
    Module(body=[
        Assign(targets=[
-          Name(id='b', ctx=Store()),
+          Name(id='a', ctx=Store()),
         ], value=Num(n=1)), type_comment="int"
      ], type_ignores=[])
 
