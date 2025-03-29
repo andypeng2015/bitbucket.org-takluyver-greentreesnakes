@@ -23,9 +23,6 @@ Contents:
 
 .. seealso::
    
-   `Python AST explorer <https://python-ast-explorer.com/>`_
-     Web-based AST viewer: paste some code in and see the AST
-
    `Thonny <http://thonny.org>`_
      A Python IDE with AST explorer built in (*Main menu => View => AST*)
 
@@ -34,6 +31,9 @@ Contents:
    
    `Instrumenting the AST <http://www.dalkescientific.com/writings/diary/archive/2010/02/22/instrumenting_the_ast.html>`_
      Using AST tools to assess code coverage
+
+   `awesome-python-ast <https://github.com/gyermolenko/awesome-python-ast>`_
+     A longer list of resources about Python ASTs (but not recently updated as of 2025)
 
 
 Indices and tables
