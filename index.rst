@@ -7,9 +7,13 @@ but before it gets compiled to byte code. That opens up a world of possibilities
 for introspection, testing, and mischief.
 
 The `official documentation for the ast module <http://docs.python.org/3/library/ast>`_
-is good, but somewhat brief. *Green Tree Snakes* is more like a field guide
-(or should that be forest guide?) for working with ASTs. To contribute to the
-guide, see the `source repository <https://bitbucket.org/takluyver/greentreesnakes>`_.
+used to be rather brief. A large part of the material from *Green Tree Snakes*,
+describing all of the AST node classes, has now been merged into the ``ast``
+module docs. The remainder here aims to serve as a field guide (or forest
+guide?) to working with ASTs in practice.
+
+To contribute to the guide, see the `source repository
+<https://bitbucket.org/takluyver/greentreesnakes>`_.
 
 Contents:
 
@@ -17,7 +21,6 @@ Contents:
    :maxdepth: 2
    
    tofrom.rst
-   nodes.rst
    manipulating.rst
    examples.rst
 
